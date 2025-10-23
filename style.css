@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+}
+
+body {
+    background-color: rgb(255, 253, 246);
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    background: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 85px;
+    padding: 5px 10%;
+}
+
+.header .logo a {
+    font-size: 40px;
+    font-weight: 600;
+    color: azure;
+    text-decoration: none;
+}
+
+.header .nav-links {
+    list-style: none;
+}
+
+.header .nav-links li {
+    display: inline-block;
+    padding: 0;
+
+}
+
+.header .nav-links a {
+    font-size: 20px;
+    font-weight: 600;
+    color: azure;
+    text-decoration: none;
+    padding-right: 10px;
+}
+
+.header .btn button {
+    font-weight: 600;
+    color: rgb(239, 255, 255);
+    background-color: rgb(27, 204, 204);
+    border-radius: 10px;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.cuadro {
+    margin-inline-start: 50px;
+    margin-inline-end: 50px;
+    border-style: outset;
+    border-radius: 10px;
+}
+
+.row {
+    display: flex;
+}
+
+.col1 {
+    flex: 3;
+}
+
+.col2 {
+    flex: 2;
+}
+
+#estetica1 {
+    height: 100px;
+    background-color: rgb(24, 198, 198);
+    border-radius: 10px;
+}
+
+#perfil {
+    width: 200px;
+    border-radius: 50%;
+    border-style: solid;
+    border-width: 5px;
+    border-color: beige;
+    position: absolute;
+    top: 150px;
+    left: 80px;
+}
+
+.desfase {
+    height: 220px;
+    display: flex;
+    align-items: end;
+}
+
+.titulo {
+    font-size: 40px;
+    margin: 10px 30px;
+}
+
+.texto {
+    font-size: 16px;
+    margin: 10px 30px;
+}
+
+#btn {
+    background-color: rgb(255, 253, 246);
+    border: none;
+    color: blue;
+    cursor: pointer;
+}
+
+.solicitudes{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.perfil2 {
+    width: 50px;
+    border-radius: 15px;
+    border-style: inset   ;
+    border-width: 5px;
+    border-color: rgb(0, 228, 253);
+}
+.btnsi{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border-style: solid;
+    color: greenyellow;
+    background-color: white;
+    border-color: greenyellow;
+    cursor: pointer;
+}
+.btnno{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border-style: solid;
+    color: red;
+    background-color: white;
+    border-color:red;
+    cursor: pointer;
+}
+.seguidos{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 10px 30px;
+}
+.perfil3 {
+    width: 50px;
+    border-radius: 50%;
+    border-style: solid   ;
+    border-width: 5px;
+    border-color: rgb(0, 0, 0);
+    border-width: 1px;
+}
